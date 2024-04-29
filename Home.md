@@ -1,1 +1,2 @@
-Welcome to the scop wiki!
+This should be a circle...
+![[Drawing 2024-04-29 22.32.40.excalidraw]]
