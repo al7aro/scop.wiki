@@ -11,12 +11,8 @@
             "id": "97e40a143db7edd8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              }
+              "type": "empty",
+              "state": {}
             }
           }
         ]
@@ -85,7 +81,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +97,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +119,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Drawing 2024-04-29 22.42.05.excalidraw.png"
               }
             }
           }
@@ -147,12 +141,12 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "97e40a143db7edd8",
+  "active": "9ad6d2217a8dd2f4",
   "lastOpenFiles": [
-    "Drawing 2024-04-29 22.42.05.excalidraw.md",
     "Drawing 2024-04-29 22.42.05.excalidraw.svg",
-    "Drawing 2024-04-29 22.42.05.excalidraw.png",
+    "Drawing 2024-04-29 22.42.05.excalidraw.md",
     "Home.md",
+    "Drawing 2024-04-29 22.42.05.excalidraw.png",
     "Drawing 2024-04-29 22.37.58.excalidraw.md",
     "Drawing 2024-04-29 22.37.06.excalidraw.md",
     "Drawing 2024-04-29 22.32.40.excalidraw.md",
